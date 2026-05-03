@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Color Theory for Frontend Developers - Understand the psychology and science behind effective color choices."
+    />
+    <title>Color Theory for Frontend Developers - The Daily Craft</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header" role="banner">
+      <div class="container header-content">
+        <a href="../index.html" class="logo">The Daily Craft</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <nav
+          id="mainNav"
+          class="nav"
+          role="navigation"
+          aria-label="Main navigation"
+        >
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../index.html#articles" class="nav-link">Articles</a>
+          <a href="../categories.html" class="nav-link">Topics</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../contact.html" class="nav-link">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="search-btn"
+            id="searchBtn"
+            aria-label="Search articles"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="8" cy="8" r="6"></circle>
+              <path d="M12 12l6 6"></path>
+            </svg>
+          </button>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <article class="article-header">
+          <a href="../index.html" class="back-link">← Back to Home</a>
+          <h1 class="article-title">Color Theory for Frontend Developers</h1>
+          <div class="article-meta">
+            <span class="badge badge-design">Design</span>
+            <span>8 min read</span>
+          </div>
+          <div class="article-author-info">
+            <div class="author-avatar">MT</div>
+            <div class="author-details">
+              <h4>Mia Torres</h4>
+              <p><time datetime="2026-04-20">April 20, 2026</time></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-body">
+          <p>
+            Color isn't just decoration—it's communication. Every color choice
+            sends a message to your users. Understanding color theory helps you
+            make intentional decisions that improve usability, accessibility,
+            and emotional impact.
+          </p>
+
+          <h2>The Color Wheel</h2>
+          <p>
+            The color wheel is the foundation of color theory. It shows the
+            relationships between colors. Primary colors (red, yellow, blue)
+            form the base. Secondary colors (orange, green, purple) are created
+            by mixing primaries. Tertiary colors result from mixing primary and
+            secondary colors.
+          </p>
+
+          <h2>Color Harmony</h2>
+          <p>
+            Harmonious color schemes create visual balance and appeal.
+            Complementary colors sit opposite each other on the wheel and create
+            high contrast. Analogous colors sit next to each other and create
+            harmony. Triadic schemes use three colors equally spaced around the
+            wheel.
+          </p>
+
+          <h3>Practical Application</h3>
+          <p>
+            Choose a dominant color for your brand. Use complementary colors for
+            calls-to-action to make them stand out. Use analogous colors for
+            related elements to show hierarchy. Test your color choices with
+            real users, especially those with color blindness.
+          </p>
+
+          <h2>Psychology of Color</h2>
+          <p>
+            Colors evoke emotions and associations. Red suggests urgency or
+            passion. Blue conveys trust and calm. Green represents growth and
+            nature. Yellow brings energy and optimism. Understanding these
+            associations helps you choose colors that reinforce your message.
+          </p>
+
+          <h2>Accessibility Considerations</h2>
+          <p>
+            Approximately 8% of men and 0.5% of women have some form of color
+            blindness. Don't rely on color alone to convey information. Use
+            patterns, icons, or text labels in addition to color. Ensure
+            sufficient contrast between text and background—at least 4.5:1 for
+            normal text.
+          </p>
+
+          <p>
+            Master color theory, and you'll create interfaces that are not just
+            beautiful, but also functional and accessible.
+          </p>
+        </article>
+
+        <section class="related-section">
+          <h2>Related Articles</h2>
+          <div class="related-grid">
+            <a
+              href="mobile-first.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-design">Design</span>
+              <h3>The Mobile-First Mindset Explained</h3>
+              <p class="card-excerpt">
+                Learn why starting small leads to better results.
+              </p>
+              <div class="card-meta">
+                <span class="author">Priya Nair</span>
+                <span class="read-time">4 min read</span>
+              </div>
+            </a>
+            <a
+              href="accessible-uis.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-accessibility">Accessibility</span>
+              <h3>Building Accessible UIs from Day One</h3>
+              <p class="card-excerpt">
+                Discover how to build inclusive interfaces that work for
+                everyone.
+              </p>
+              <div class="card-meta">
+                <span class="author">Sarah Chen</span>
+                <span class="read-time">7 min read</span>
+              </div>
+            </a>
+            <a
+              href="semantic-html.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-html">HTML</span>
+              <h3>Semantic HTML: Why It Matters in 2026</h3>
+              <p class="card-excerpt">
+                The foundation of accessible, maintainable web.
+              </p>
+              <div class="card-meta">
+                <span class="author">Alex Morgan</span>
+                <span class="read-time">3 min read</span>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>The Daily Craft</h4>
+            <p>Thoughtful articles about the craft of building the web.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 3.8a7.7 7.7 0 01-2.2.6 3.85 3.85 0 001.7-2.1 7.7 7.7 0 01-2.4.9 3.85 3.85 0 00-6.6 3.5A10.9 10.9 0 012.4 3.2a3.85 3.85 0 001.2 5.1 3.8 3.8 0 01-1.7-.5v.05a3.85 3.85 0 003.1 3.8 3.85 3.85 0 01-1.7.07 3.85 3.85 0 003.6 2.7A7.7 7.7 0 011 16.8a10.9 10.9 0 005.9 1.7c7.1 0 11-5.9 11-11 0-.17 0-.33 0-.5a7.85 7.85 0 001.9-2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M4.5 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM2 8h5v10H2V8zm7 0h5v1.5h.07c.7-1.3 2.4-2.7 4.9-2.7 5.2 0 6.2 3.4 6.2 7.8v8.9h-5v-7.9c0-1.9-.04-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3v7.9H9V8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../index.html#articles">Articles</a></li>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="../category.html?cat=html">HTML</a></li>
+              <li><a href="../category.html?cat=css">CSS</a></li>
+              <li><a href="../category.html?cat=javascript">JavaScript</a></li>
+              <li><a href="../category.html?cat=design">Design</a></li>
+              <li>
+                <a href="../category.html?cat=accessibility">Accessibility</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Daily Craft. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/theme.js" defer></script>
+    <script src="../js/nav.js" defer></script>
+    <script src="../js/search.js" defer></script>
+  </body>
+</html>

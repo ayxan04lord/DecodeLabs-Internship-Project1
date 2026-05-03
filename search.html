@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search articles on The Daily Craft." />
+    <title>Search - The Daily Craft</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header" role="banner">
+      <div class="container header-content">
+        <a href="index.html" class="logo">The Daily Craft</a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+
+        <nav
+          id="mainNav"
+          class="nav"
+          role="navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#articles" class="nav-link">Articles</a>
+          <a href="categories.html" class="nav-link">Topics</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="search-btn"
+            id="searchBtn"
+            aria-label="Search articles"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="8" cy="8" r="6"></circle>
+              <path d="M12 12l6 6"></path>
+            </svg>
+          </button>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <div class="container">
+        <section style="padding: 4rem 0; text-align: center">
+          <h1 style="color: var(--color-dark); margin-bottom: 1rem">
+            Search Articles
+          </h1>
+          <p
+            style="
+              color: var(--color-mid);
+              font-size: 1.1rem;
+              margin-bottom: 2rem;
+            "
+          >
+            Click the search icon in the header to find articles
+          </p>
+          <button class="cta-button" id="openSearchBtn" style="margin: 0 auto">
+            Open Search
+          </button>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>The Daily Craft</h4>
+            <p>Thoughtful articles about the craft of building the web.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 3.8a7.7 7.7 0 01-2.2.6 3.85 3.85 0 001.7-2.1 7.7 7.7 0 01-2.4.9 3.85 3.85 0 00-6.6 3.5A10.9 10.9 0 012.4 3.2a3.85 3.85 0 001.2 5.1 3.8 3.8 0 01-1.7-.5v.05a3.85 3.85 0 003.1 3.8 3.85 3.85 0 01-1.7.07 3.85 3.85 0 003.6 2.7A7.7 7.7 0 011 16.8a10.9 10.9 0 005.9 1.7c7.1 0 11-5.9 11-11 0-.17 0-.33 0-.5a7.85 7.85 0 001.9-2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M4.5 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM2 8h5v10H2V8zm7 0h5v1.5h.07c.7-1.3 2.4-2.7 4.9-2.7 5.2 0 6.2 3.4 6.2 7.8v8.9h-5v-7.9c0-1.9-.04-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3v7.9H9V8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#articles">Articles</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="category.html?cat=html">HTML</a></li>
+              <li><a href="category.html?cat=css">CSS</a></li>
+              <li><a href="category.html?cat=javascript">JavaScript</a></li>
+              <li><a href="category.html?cat=design">Design</a></li>
+              <li>
+                <a href="category.html?cat=accessibility">Accessibility</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Daily Craft. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/theme.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script defer>
+      const openSearchBtn = document.getElementById("openSearchBtn");
+      if (openSearchBtn) {
+        openSearchBtn.addEventListener("click", () => {
+          const searchBtn = document.getElementById("searchBtn");
+          if (searchBtn) searchBtn.click();
+        });
+      }
+    </script>
+  </body>
+</html>

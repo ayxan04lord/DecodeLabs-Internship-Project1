@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Daily Craft - A clean, editorial-style publication platform for web development articles."
+    />
+    <title>The Daily Craft - Web Development Articles</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header" role="banner">
+      <div class="container header-content">
+        <a href="index.html" class="logo">The Daily Craft</a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+
+        <nav
+          id="mainNav"
+          class="nav"
+          role="navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="#articles" class="nav-link">Articles</a>
+          <a href="categories.html" class="nav-link">Topics</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="search-btn"
+            id="searchBtn"
+            aria-label="Search articles"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="8" cy="8" r="6"></circle>
+              <path d="M12 12l6 6"></path>
+            </svg>
+          </button>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <article class="hero-card">
+            <span class="badge badge-engineering">Engineering</span>
+            <h1>The Art of Writing Code That Humans Can Read</h1>
+            <p class="meta">
+              <span class="author">Alex Morgan</span>
+              <span class="separator">·</span>
+              <time datetime="2026-04-18">April 18, 2026</time>
+            </p>
+            <p class="excerpt">
+              Clean code isn't just about functionality—it's about
+              communication. Learn the principles that transform your code from
+              working to maintainable, and why readability matters more than
+              cleverness.
+            </p>
+            <a href="article.html" class="cta-button">Read Article →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Article Grid -->
+      <section class="articles-section" id="articles">
+        <div class="container">
+          <h2>Latest Articles</h2>
+          <div class="article-grid">
+            <a
+              href="articles/accessible-uis.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-accessibility">Accessibility</span>
+              <h3>Building Accessible UIs from Day One</h3>
+              <p class="card-excerpt">
+                Accessibility isn't an afterthought—it's a foundation. Discover
+                how to build inclusive interfaces that work for everyone, from
+                the first line of code.
+              </p>
+              <div class="card-meta">
+                <span class="author">Sarah Chen</span>
+                <span class="read-time">7 min read</span>
+              </div>
+            </a>
+
+            <a
+              href="articles/css-grid-flexbox.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-css">CSS</span>
+              <h3>CSS Grid vs Flexbox: When to Use Each</h3>
+              <p class="card-excerpt">
+                Two powerful layout tools, one question: which one should you
+                use? Master the decision-making process and level up your CSS
+                game.
+              </p>
+              <div class="card-meta">
+                <span class="author">James Park</span>
+                <span class="read-time">5 min read</span>
+              </div>
+            </a>
+
+            <a
+              href="articles/mobile-first.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-design">Design</span>
+              <h3>The Mobile-First Mindset Explained</h3>
+              <p class="card-excerpt">
+                Mobile-first isn't just a buzzword—it's a philosophy that
+                changes how you approach responsive design. Learn why starting
+                small leads to better results.
+              </p>
+              <div class="card-meta">
+                <span class="author">Priya Nair</span>
+                <span class="read-time">4 min read</span>
+              </div>
+            </a>
+
+            <a
+              href="articles/javascript-state.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-javascript">JavaScript</span>
+              <h3>JavaScript State Without a Framework</h3>
+              <p class="card-excerpt">
+                You don't need Redux or Vuex to manage state effectively.
+                Explore vanilla JavaScript patterns that scale and keep your
+                code clean.
+              </p>
+              <div class="card-meta">
+                <span class="author">Tom Adeyemi</span>
+                <span class="read-time">6 min read</span>
+              </div>
+            </a>
+
+            <a
+              href="articles/color-theory.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-design">Design</span>
+              <h3>Color Theory for Frontend Developers</h3>
+              <p class="card-excerpt">
+                Color isn't just decoration—it's communication. Understand the
+                psychology and science behind effective color choices in web
+                design.
+              </p>
+              <div class="card-meta">
+                <span class="author">Mia Torres</span>
+                <span class="read-time">8 min read</span>
+              </div>
+            </a>
+
+            <a
+              href="articles/semantic-html.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-html">HTML</span>
+              <h3>Semantic HTML: Why It Matters in 2026</h3>
+              <p class="card-excerpt">
+                Semantic HTML is the foundation of accessible, maintainable web.
+                Learn why it matters and how to use it effectively in modern
+                projects.
+              </p>
+              <div class="card-meta">
+                <span class="author">Alex Morgan</span>
+                <span class="read-time">3 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Signup -->
+      <section class="newsletter">
+        <div class="container">
+          <h2>Get the best articles in your inbox</h2>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="emailInput" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="emailInput"
+              class="newsletter-input"
+              placeholder="your@email.com"
+              required
+              aria-label="Email address"
+            />
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+          <p class="newsletter-message" id="newsletterMessage"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>The Daily Craft</h4>
+            <p>Thoughtful articles about the craft of building the web.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 3.8a7.7 7.7 0 01-2.2.6 3.85 3.85 0 001.7-2.1 7.7 7.7 0 01-2.4.9 3.85 3.85 0 00-6.6 3.5A10.9 10.9 0 012.4 3.2a3.85 3.85 0 001.2 5.1 3.8 3.8 0 01-1.7-.5v.05a3.85 3.85 0 003.1 3.8 3.85 3.85 0 01-1.7.07 3.85 3.85 0 003.6 2.7A7.7 7.7 0 011 16.8a10.9 10.9 0 005.9 1.7c7.1 0 11-5.9 11-11 0-.17 0-.33 0-.5a7.85 7.85 0 001.9-2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M4.5 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM2 8h5v10H2V8zm7 0h5v1.5h.07c.7-1.3 2.4-2.7 4.9-2.7 5.2 0 6.2 3.4 6.2 7.8v8.9h-5v-7.9c0-1.9-.04-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3v7.9H9V8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#articles">Articles</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="category.html?cat=html">HTML</a></li>
+              <li><a href="category.html?cat=css">CSS</a></li>
+              <li><a href="category.html?cat=javascript">JavaScript</a></li>
+              <li><a href="category.html?cat=design">Design</a></li>
+              <li>
+                <a href="category.html?cat=accessibility">Accessibility</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Daily Craft. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/theme.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script defer>
+      // Newsletter validation
+      const form = document.getElementById("newsletterForm");
+      const input = document.getElementById("emailInput");
+      const message = document.getElementById("newsletterMessage");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        if (!input.value.trim()) {
+          input.classList.add("shake");
+          setTimeout(() => input.classList.remove("shake"), 400);
+          return;
+        }
+
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(input.value)) {
+          input.classList.add("shake");
+          setTimeout(() => input.classList.remove("shake"), 400);
+          return;
+        }
+
+        message.textContent = "You're subscribed!";
+        message.classList.add("success");
+        input.value = "";
+        setTimeout(() => {
+          message.textContent = "";
+          message.classList.remove("success");
+        }, 3000);
+      });
+    </script>
+  </body>
+</html>

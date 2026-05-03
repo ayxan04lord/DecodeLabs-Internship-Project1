@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse articles by category on The Daily Craft."
+    />
+    <title>Category - The Daily Craft</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header" role="banner">
+      <div class="container header-content">
+        <a href="index.html" class="logo">The Daily Craft</a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+
+        <nav
+          id="mainNav"
+          class="nav"
+          role="navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#articles" class="nav-link">Articles</a>
+          <a href="categories.html" class="nav-link">Topics</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="search-btn" aria-label="Search articles">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="8" cy="8" r="6"></circle>
+              <path d="M12 12l6 6"></path>
+            </svg>
+          </button>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <div class="container">
+        <!-- Category Header -->
+        <section class="category-header">
+          <h1 id="categoryTitle">Category</h1>
+          <p id="categoryDesc">Browse articles in this category</p>
+        </section>
+
+        <!-- Category Articles -->
+        <section class="category-section">
+          <div class="article-grid" id="categoryArticles">
+            <!-- Articles will be populated by JavaScript -->
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>The Daily Craft</h4>
+            <p>Thoughtful articles about the craft of building the web.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 3.8a7.7 7.7 0 01-2.2.6 3.85 3.85 0 001.7-2.1 7.7 7.7 0 01-2.4.9 3.85 3.85 0 00-6.6 3.5A10.9 10.9 0 012.4 3.2a3.85 3.85 0 001.2 5.1 3.8 3.8 0 01-1.7-.5v.05a3.85 3.85 0 003.1 3.8 3.85 3.85 0 01-1.7.07 3.85 3.85 0 003.6 2.7A7.7 7.7 0 011 16.8a10.9 10.9 0 005.9 1.7c7.1 0 11-5.9 11-11 0-.17 0-.33 0-.5a7.85 7.85 0 001.9-2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M4.5 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM2 8h5v10H2V8zm7 0h5v1.5h.07c.7-1.3 2.4-2.7 4.9-2.7 5.2 0 6.2 3.4 6.2 7.8v8.9h-5v-7.9c0-1.9-.04-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3v7.9H9V8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#articles">Articles</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="category.html?cat=html">HTML</a></li>
+              <li><a href="category.html?cat=css">CSS</a></li>
+              <li><a href="category.html?cat=javascript">JavaScript</a></li>
+              <li><a href="category.html?cat=design">Design</a></li>
+              <li>
+                <a href="category.html?cat=accessibility">Accessibility</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Daily Craft. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/theme.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script defer>
+      // Article data by category
+      const articles = {
+        html: [
+          {
+            title: "Semantic HTML: Why It Matters in 2026",
+            excerpt:
+              "Semantic HTML is the foundation of accessible, maintainable web. Learn why it matters and how to use it effectively in modern projects.",
+            author: "Alex Morgan",
+            readTime: "3 min read",
+            badge: "HTML",
+            url: "articles/semantic-html.html",
+          },
+        ],
+        css: [
+          {
+            title: "CSS Grid vs Flexbox: When to Use Each",
+            excerpt:
+              "Two powerful layout tools, one question: which one should you use? Master the decision-making process and level up your CSS game.",
+            author: "James Park",
+            readTime: "5 min read",
+            badge: "CSS",
+            url: "articles/css-grid-flexbox.html",
+          },
+        ],
+        javascript: [
+          {
+            title: "JavaScript State Without a Framework",
+            excerpt:
+              "You don't need Redux or Vuex to manage state effectively. Explore vanilla JavaScript patterns that scale and keep your code clean.",
+            author: "Tom Adeyemi",
+            readTime: "6 min read",
+            badge: "JavaScript",
+            url: "articles/javascript-state.html",
+          },
+        ],
+        design: [
+          {
+            title: "The Mobile-First Mindset Explained",
+            excerpt:
+              "Mobile-first isn't just a buzzword—it's a philosophy that changes how you approach responsive design. Learn why starting small leads to better results.",
+            author: "Priya Nair",
+            readTime: "4 min read",
+            badge: "Design",
+            url: "articles/mobile-first.html",
+          },
+          {
+            title: "Color Theory for Frontend Developers",
+            excerpt:
+              "Color isn't just decoration—it's communication. Understand the psychology and science behind effective color choices in web design.",
+            author: "Mia Torres",
+            readTime: "8 min read",
+            badge: "Design",
+            url: "articles/color-theory.html",
+          },
+        ],
+        accessibility: [
+          {
+            title: "Building Accessible UIs from Day One",
+            excerpt:
+              "Accessibility isn't an afterthought—it's a foundation. Discover how to build inclusive interfaces that work for everyone, from the first line of code.",
+            author: "Sarah Chen",
+            readTime: "7 min read",
+            badge: "Accessibility",
+            url: "articles/accessible-uis.html",
+          },
+        ],
+      };
+
+      const categoryNames = {
+        html: "HTML",
+        css: "CSS",
+        javascript: "JavaScript",
+        design: "Design",
+        accessibility: "Accessibility",
+      };
+
+      const categoryDescriptions = {
+        html: "Explore articles about semantic HTML, structure, and best practices for building the web.",
+        css: "Learn about styling, layouts, animations, and modern CSS techniques.",
+        javascript:
+          "Discover JavaScript patterns, vanilla JS solutions, and modern development practices.",
+        design:
+          "Read about design principles, UX, mobile-first thinking, and visual design.",
+        accessibility:
+          "Learn how to build inclusive, accessible interfaces for everyone.",
+      };
+
+      const badgeClasses = {
+        HTML: "badge-html",
+        CSS: "badge-css",
+        JavaScript: "badge-javascript",
+        Design: "badge-design",
+        Accessibility: "badge-accessibility",
+      };
+
+      // Get category from URL
+      const params = new URLSearchParams(window.location.search);
+      const category = params.get("cat") || "html";
+
+      // Update page title and description
+      const categoryTitle = document.getElementById("categoryTitle");
+      const categoryDesc = document.getElementById("categoryDesc");
+      const categoryArticles = document.getElementById("categoryArticles");
+
+      categoryTitle.textContent = categoryNames[category] || "Category";
+      categoryDesc.textContent =
+        categoryDescriptions[category] || "Browse articles in this category";
+
+      // Populate articles
+      const categoryArticleList = articles[category] || [];
+
+      if (categoryArticleList.length === 0) {
+        categoryArticles.innerHTML =
+          '<p style="grid-column: 1 / -1; text-align: center; padding: 2rem; color: var(--color-mid);">No articles found in this category.</p>';
+      } else {
+        categoryArticleList.forEach((article, index) => {
+          const card = document.createElement("a");
+          card.href = article.url;
+          card.className = "article-card";
+          card.style.animationDelay = `${index * 0.1}s`;
+          card.innerHTML = `
+          <span class="badge ${badgeClasses[article.badge]}">${article.badge}</span>
+          <h3>${article.title}</h3>
+          <p class="card-excerpt">${article.excerpt}</p>
+          <div class="card-meta">
+            <span class="author">${article.author}</span>
+            <span class="read-time">${article.readTime}</span>
+          </div>
+        `;
+          categoryArticles.appendChild(card);
+        });
+      }
+    </script>
+  </body>
+</html>

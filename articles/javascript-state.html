@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="JavaScript State Without a Framework - Explore vanilla JavaScript patterns that scale."
+    />
+    <title>JavaScript State Without a Framework - The Daily Craft</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header" role="banner">
+      <div class="container header-content">
+        <a href="../index.html" class="logo">The Daily Craft</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <nav
+          id="mainNav"
+          class="nav"
+          role="navigation"
+          aria-label="Main navigation"
+        >
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../index.html#articles" class="nav-link">Articles</a>
+          <a href="../categories.html" class="nav-link">Topics</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../contact.html" class="nav-link">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="search-btn"
+            id="searchBtn"
+            aria-label="Search articles"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="8" cy="8" r="6"></circle>
+              <path d="M12 12l6 6"></path>
+            </svg>
+          </button>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <article class="article-header">
+          <a href="../index.html" class="back-link">← Back to Home</a>
+          <h1 class="article-title">JavaScript State Without a Framework</h1>
+          <div class="article-meta">
+            <span class="badge badge-javascript">JavaScript</span>
+            <span>6 min read</span>
+          </div>
+          <div class="article-author-info">
+            <div class="author-avatar">TA</div>
+            <div class="author-details">
+              <h4>Tom Adeyemi</h4>
+              <p><time datetime="2026-04-19">April 19, 2026</time></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-body">
+          <p>
+            You don't need Redux, Vuex, or any state management library to build
+            scalable applications. Vanilla JavaScript provides powerful patterns
+            for managing state effectively. Let's explore how to build
+            maintainable state management without frameworks.
+          </p>
+
+          <h2>Understanding State</h2>
+          <p>
+            State is simply data that changes over time. In web applications,
+            state represents the current condition of your app—user data, UI
+            state, application settings, and more. The challenge isn't managing
+            state itself; it's managing it predictably.
+          </p>
+
+          <h2>The Observer Pattern</h2>
+          <p>
+            The Observer pattern is the foundation of reactive state management.
+            When state changes, observers are notified and can react
+            accordingly. This pattern is simple but powerful.
+          </p>
+
+          <h3>Implementation</h3>
+          <p>
+            Create a simple state manager using JavaScript classes. Store your
+            state in a private variable, provide methods to update it, and
+            notify subscribers when changes occur. This gives you a predictable,
+            testable way to manage state.
+          </p>
+
+          <h2>Best Practices</h2>
+          <p>
+            Keep state immutable when possible. Create new objects instead of
+            mutating existing ones. This makes it easier to track changes and
+            debug issues. Use descriptive action names. Instead of generic
+            "update" methods, use specific actions like "addTodo" or
+            "setUserData".
+          </p>
+
+          <h3>Separation of Concerns</h3>
+          <p>
+            Keep your state logic separate from your UI logic. This makes your
+            code more testable and reusable. Your state manager shouldn't know
+            about the DOM. Your UI components shouldn't directly manipulate
+            state.
+          </p>
+
+          <h2>When to Use Frameworks</h2>
+          <p>
+            For small to medium projects, vanilla JavaScript state management is
+            often sufficient. For large, complex applications with many
+            developers, a framework might provide helpful structure and tooling.
+            But don't assume you need a framework—start simple and add
+            complexity only when necessary.
+          </p>
+
+          <p>
+            Master vanilla JavaScript state management, and you'll understand
+            the principles that underlie all modern frameworks.
+          </p>
+        </article>
+
+        <section class="related-section">
+          <h2>Related Articles</h2>
+          <div class="related-grid">
+            <a
+              href="semantic-html.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-html">HTML</span>
+              <h3>Semantic HTML: Why It Matters in 2026</h3>
+              <p class="card-excerpt">
+                The foundation of accessible, maintainable web.
+              </p>
+              <div class="card-meta">
+                <span class="author">Alex Morgan</span>
+                <span class="read-time">3 min read</span>
+              </div>
+            </a>
+            <a
+              href="accessible-uis.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-accessibility">Accessibility</span>
+              <h3>Building Accessible UIs from Day One</h3>
+              <p class="card-excerpt">
+                Discover how to build inclusive interfaces that work for
+                everyone.
+              </p>
+              <div class="card-meta">
+                <span class="author">Sarah Chen</span>
+                <span class="read-time">7 min read</span>
+              </div>
+            </a>
+            <a
+              href="css-grid-flexbox.html"
+              class="article-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <span class="badge badge-css">CSS</span>
+              <h3>CSS Grid vs Flexbox: When to Use Each</h3>
+              <p class="card-excerpt">
+                Master the decision-making process and level up your CSS game.
+              </p>
+              <div class="card-meta">
+                <span class="author">James Park</span>
+                <span class="read-time">5 min read</span>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>The Daily Craft</h4>
+            <p>Thoughtful articles about the craft of building the web.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 3.8a7.7 7.7 0 01-2.2.6 3.85 3.85 0 001.7-2.1 7.7 7.7 0 01-2.4.9 3.85 3.85 0 00-6.6 3.5A10.9 10.9 0 012.4 3.2a3.85 3.85 0 001.2 5.1 3.8 3.8 0 01-1.7-.5v.05a3.85 3.85 0 003.1 3.8 3.85 3.85 0 01-1.7.07 3.85 3.85 0 003.6 2.7A7.7 7.7 0 011 16.8a10.9 10.9 0 005.9 1.7c7.1 0 11-5.9 11-11 0-.17 0-.33 0-.5a7.85 7.85 0 001.9-2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M4.5 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM2 8h5v10H2V8zm7 0h5v1.5h.07c.7-1.3 2.4-2.7 4.9-2.7 5.2 0 6.2 3.4 6.2 7.8v8.9h-5v-7.9c0-1.9-.04-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3v7.9H9V8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../index.html#articles">Articles</a></li>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="../category.html?cat=html">HTML</a></li>
+              <li><a href="../category.html?cat=css">CSS</a></li>
+              <li><a href="../category.html?cat=javascript">JavaScript</a></li>
+              <li><a href="../category.html?cat=design">Design</a></li>
+              <li>
+                <a href="../category.html?cat=accessibility">Accessibility</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Daily Craft. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/theme.js" defer></script>
+    <script src="../js/nav.js" defer></script>
+    <script src="../js/search.js" defer></script>
+  </body>
+</html>
